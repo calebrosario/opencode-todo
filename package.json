@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Todo task list for OpenCode V2 — a model-facing todo tool plus a live TUI session panel. Restores the V1 todo workflow.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/calebrosario/opencode-todo.git"

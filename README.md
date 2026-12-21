@@ -100,4 +100,4 @@ emits `updated`; the panel re-fetches via the RPC `list` method.
 
 ## License
 
-MIT © Caleb Rosario
+MITNC-1.0 (MIT + NO CLAUDE) © Caleb Rosario
